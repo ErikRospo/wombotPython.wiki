@@ -1,6 +1,6 @@
-## background
+## Background
 Wombot is a free AI generated art tool. It does have a UI, but no way to access the API. This is a solution to this.  
-## File structure:
+## File structure
 `/project` contains the starting module, the attempts at converting to python. This is generally old, unfeatured code.   
 `/using_mod` contains the offshoots of `/project`. this has many sub-projects within it.  
 `/using_mod/js` has the most features that are *fully* Javascript. This is not the most featured project, however.  
